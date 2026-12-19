@@ -101,3 +101,8 @@ default sort — are mine, and I can defend every one of them.
 Real backend + accounts, WhatsApp/SMS notifications when you're matched, a map view, verified NGO
 profiles, reliability computed from real completions, and Telugu/Hindi UI for the people who need
 it most.
+
+## Tools I used
+- **Google Stitch:** Sahyog design system (warm editorial, terracotta/cream): https://stitch.google.com/projects/2952134973947375319
+- **Kiro:** Build-with-spec session (requirements/design/tasks): https://app.kiro.dev/session/46f45e36-5da6-4341-8ca8-aff322e53449
+- **Codex / Muse:** build, tests (9/9), headless verification.
